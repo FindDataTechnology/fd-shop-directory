@@ -1,0 +1,14 @@
+{
+  "schema": "domain-pattern-module-implementation/v1",
+  "status": "implemented",
+  "domain": "ecommerce",
+  "pattern": "transaction-fulfillment",
+  "module": "state-machine",
+  "summary": "fd-shop-directory 的 state-machine 由本项目仓内真实实现承载（证据逐条存在）。",
+  "evidence": [
+    "path:fd_shop_directory/directory.py",
+    "path:fd_shop_directory/app.py"
+  ],
+  "updated": "2026-12-31",
+  "platform_bindings": []
+}
